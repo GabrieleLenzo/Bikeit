@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bikeit</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="wrap header__top">
+      <a class="brand" href="#">
+        <img src="logo.png" alt="Bikeit" class="brand__logo">
+      </a>
+
+      <nav class="nav">
+        <a href="#">Itinerari</a>
+        <a href="#">Gift Card</a>
+        <a href="#">Consigli di Viaggio</a>
+        <a href="#" class="nav__drop">Contattaci <span class="chev">▾</span></a>
+      </nav>
+
+      <div class="headIcons">
+        <span class="flag">🇮🇹</span>
+        <span class="iconBtn" aria-label="Carrello">🛒</span>
+        <span class="iconBtn" aria-label="Menu">☰</span>
+        <span class="userBubble">8</span>
+      </div>
+    </div>
+
+    <div class="wrap header__search">
+      <div class="search">
+        <div class="search__item">
+          <span class="search__label">Località</span>
+          <span class="search__value">Tutte le località</span>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="search__item">
+          <span class="search__label">Ospiti</span>
+          <span class="search__value">2 adulti</span>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="search__item">
+          <span class="search__label">Periodo</span>
+          <span class="search__value">Tutti i periodi</span>
+        </div>
+
+        <button class="search__btn">🔍 Cerca</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__left">
+        <h1 class="hero__title">
+          UN NUOVO MODO<br>
+          DI VIAGGIARE IN<br>
+          BICI
+        </h1>
+
+        <p class="hero__sub">
+          Seleziona il tuo viaggio in bici tra una vasta scelta di itinerari da
+          un'unica piattaforma online
+        </p>
+      </div>
+
+      <div class="hero__right">
+        <div class="heroCard">
+          <img src="ciclista.jpg" alt="Ciclista" class="heroCard__img">
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about">
+      <div class="about__left">
+        <h2 class="h2">Cos'è Bikeit?</h2>
+        <p class="p">
+          Bikeit nasce dall’esperienza di un tour operator digitale leader in Europa per l’organizzazione di viaggi in montagna.
+          Bikeit punta a rivoluzionare il settore del cicloturismo. Una piattaforma semplice e veloce che centralizza i migliori
+          itinerari al mondo da percorrere in bici
+        </p>
+      </div>
+
+      <div class="about__right">
+        <div class="pillList">
+          <div class="pillItem pillItem--big">
+            <span class="dot"></span>
+            <div>
+              <strong>Itinerari in giro per il mondo</strong>
+              <p>Con Bikeit potrai selezionare il viaggio in bici più adatto a te, scegliendo tra numerosi itinerari mozzafiato in Italia, in Europa e oltre.</p>
+            </div>
+          </div>
+
+          <div class="pillItem"><span class="dot"></span> Partenze self-guided e guided</div>
+          <div class="pillItem"><span class="dot"></span> Alloggi bike-friendly</div>
+          <div class="pillItem"><span class="dot"></span> Viaggia senza pensieri</div>
+          <div class="pillItem"><span class="dot"></span> Prenota con un click</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how">
+      <h2 class="how__title">Come funziona</h2>
+
+      <div class="steps">
+        <article class="step">
+          <div class="step__top">
+            <div class="step__num">01</div>
+            <div class="step__ico" aria-hidden="true">
+              <!-- icon semplice -->
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M10.5 3.5h9v9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <path d="M20 4L12 12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <path d="M10 7H6a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <h3>Confronta gli itinerari</h3>
+          <p>Seleziona la destinazione e trova l’itinerario più conforme al tuo livello. Potrai scegliere tra una vasta proposta di viaggi in tutto il mondo.</p>
+        </article>
+
+        <article class="step">
+          <div class="step__top">
+            <div class="step__num">02</div>
+            <div class="step__ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 6h16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <path d="M7 6V4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <path d="M17 6V4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <path d="M6 10h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <path d="M4 6v14h16V6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <h3>Scegli la tua avventura</h3>
+          <p>Una volta trovato l’itinerario ideale, consulta la scheda prodotto con tutte le caratteristiche e specifiche del tuo viaggio.</p>
+        </article>
+
+        <article class="step">
+          <div class="step__top">
+            <div class="step__num">03</div>
+            <div class="step__ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M6 17a3 3 0 1 0 0.01 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <path d="M18 17a3 3 0 1 0 0.01 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <path d="M6 17h4l5-9h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M10 17l2-6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <h3>Seleziona la tua bicicletta</h3>
+          <p>Nella personalizzazione del tuo pacchetto, potrai includere il noleggio della bici e scegliere di portare il tuo mezzo.</p>
+        </article>
+
+        <article class="step">
+          <div class="step__top">
+            <div class="step__num">04</div>
+            <div class="step__ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M6 18a3 3 0 1 0 0.01 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <path d="M18 18a3 3 0 1 0 0.01 0" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                <path d="M6 18h4l5-9h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M13 5h-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <h3>Salta in sella</h3>
+          <p>Completa l’ordine e preparati per la tua prossima avventura. Davanti solo goderti il viaggio, al resto ci pensa Bikeit!</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- GUIDES -->
+    <section class="guides">
+      <div class="guides__head">
+        <h2 class="h2">Guide e suggerimenti</h2>
+        <a class="allLink" href="#">Tutti gli articoli →</a>
+      </div>
+
+      <div class="guideGrid">
+        <article class="guide">
+          <a href="#" class="guide__title">Portapacchi bici: quale scegliere per il tuo viaggio in bicicletta</a>
+          <div class="guide__meta">20/12/2024</div>
+          <p class="guide__text">Portapacchi per bici: un accessorio leggero e versatile per guidare comodamente trasportando i tuoi …</p>
+        </article>
+
+        <article class="guide">
+          <a href="#" class="guide__title">Austria in bici: esperienze indimenticabili tra vette</a>
+          <div class="guide__meta">11/01/2024</div>
+          <p class="guide__text">Ti piacerebbe affrontare un tour in Austria in bici? Scopri percorsi e paesaggi montani …</p>
+        </article>
+
+        <article class="guide">
+          <a href="#" class="guide__title">Vacanze in bicicletta organizzate: pianificazione su due ruote</a>
+          <div class="guide__meta">29/10/2023</div>
+          <p class="guide__text">Vivi le tue prossime vacanze in bicicletta organizzate con Bikeit. Scopri itinerari affascinanti …</p>
+        </article>
+
+        <article class="guide">
+          <a href="#" class="guide__title">Come allenarsi per un viaggio in bici: consigli per l’allenamento</a>
+          <div class="guide__meta">15/11/2023</div>
+          <p class="guide__text">Vorresti sapere come allenarsi per il prossimo viaggio in bici? Leggi questo articolo …</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PARTNERS ROW -->
+    <section class="partners">
+      <div class="partners__row">
+        <span class="partner">SCARPA</span>
+        <span class="partner">GIV</span>
+        <span class="partner">TNS</span>
+        <span class="partner">HIPMILLER</span>
+        <span class="partner">BIKE</span>
+      </div>
+    </section>
+
+    <!-- REVIEWS (2 righe come in foto) -->
+    <section class="reviews">
+      <div class="reviewsGrid">
+        <article class="review">
+          <div class="stars">★★★★★</div>
+          <p>Weekend lungo nelle Langhe stupendo! Servizio eccellente e itinerario top, super organizzato.</p>
+          <div class="who">Evelin — 10 marzo 2023</div>
+        </article>
+
+        <article class="review">
+          <div class="stars">★★★★★</div>
+          <p>Non avevo mai fatto un viaggio in bici così: organizzazione perfetta e assistenza sempre rapida.</p>
+          <div class="who">Luca — 25 marzo 2023</div>
+        </article>
+
+        <article class="review">
+          <div class="stars">★★★★★</div>
+          <p>Ottime strutture e itinerario consigliato. Esperienza davvero completa e prenotazione semplice.</p>
+          <div class="who">Tommaso — 10 marzo 2023</div>
+        </article>
+
+        <article class="review">
+          <div class="stars">★★★★★</div>
+          <p>Tutto organizzato alla perfezione: abbiamo solo pedalato e ci siamo goduti il viaggio. Top!</p>
+          <div class="who">Marco — 6 marzo 2023</div>
+        </article>
+
+        <article class="review">
+          <div class="stars">★★★★★</div>
+          <p>Pedalare nel deserto è stato incredibile. Supporto perfetto e tappe ben studiate.</p>
+          <div class="who">Mirko — 11 marzo 2023</div>
+        </article>
+
+        <article class="review">
+          <div class="stars">★★★★★</div>
+          <p>Fantastica esperienza: ottima organizzazione e scelta delle strutture. Da ripetere!</p>
+          <div class="who">Alberto — 11 marzo 2023</div>
+        </article>
+
+        <article class="review">
+          <div class="stars">★★★★★</div>
+          <p>Perfetto per famiglie: tutto curato nei dettagli, assistenza presente e itinerari bellissimi.</p>
+          <div class="who">Claudio — 27 agosto 2022</div>
+        </article>
+
+        <article class="review">
+          <div class="stars">★★★★★</div>
+          <p>Prenotare è stato semplicissimo: risposta veloce e viaggio filato tutto liscio. Consigliato.</p>
+          <div class="who">Fabio — 27 marzo 2023</div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="wrap footer__top">
+      <div class="footBrand">
+        <img src="logo.png" alt="Bikeit" class="footBrand__logo">
+        <p>Salta in sella, al resto ci pensa Bikeit: scegli l’itinerario, personalizza il viaggio e goditi la tua prossima avventura in bici.</p>
+      </div>
+
+      <div class="footCol">
+        <h4>Supporto</h4>
+        <a href="#">Supporto</a>
+      </div>
+    </div>
+
+    <div class="wrap footer__bottom">
+      <div class="legal">
+        © 2026 Sportit S.r.l. • Cookie policy • Privacy • Termini
+      </div>
+
+      <div class="social">
+        <span class="flag">🇮🇹</span>
+        <span class="iconBtn">f</span>
+        <span class="iconBtn">◎</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
